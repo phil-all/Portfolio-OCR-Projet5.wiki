@@ -1,3 +1,5 @@
+Emojis commits are based on following rules, which are inspired by [parmentf/GitCommitEmoji.md](https://gist.github.com/parmentf/035de27d6ed1dce0b36a)
+
 |   Commit type                          | Emoji                                         |
 |:---------------------------------------|:----------------------------------------------|
 |-- **Front** --
