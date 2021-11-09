@@ -10,16 +10,32 @@ phpcs is used to respect PSR.
 
 ## Installation
 
-### :bug: Troubles via composer
+You can install phpcs via composer.
+
+###  :bug: command troubles
+
+**composer phpcs install**
 
 phpcs command could stay unknown as in my terminal despite a global 4.-.- version install via `composer` following carefully [phpcs documentation](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Usage).
 
-### :bulb: Problem bypass
+:bulb: **alternative install**
 
-Make a 3.5.4 version install directly by linux packages of my distribution, as follow :
+Make a 3.5.4 version install directly by `linux packages` of my distribution, as follow :
 
 ```bash
 sudo apt-get update && sudo apt-get install phpcs 3.5.4
+```
+
+### :bug: apache server troubles
+
+In my case, phpcs launch a new apache server wich kill my `lampp apache server`, and avoid it to restart.
+
+:bulb: **restart apache lampp server**
+
+To restart correctly lampp, the phpcs launching apache have first to be stoped :
+
+```bash
+sudo service apache2 stop
 ```
 
 ## Standard list
@@ -68,7 +84,7 @@ phpcbf --standard=PSR12 ./libraries/routes
 
 More details in [Fixing Errors Automatically](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Fixing-Errors-Automatically) chapter of documentation.
 
-## Ignorer files
+## Ignore files
 
 To ignore following filess: test, vendor, .phpdoc :
 
