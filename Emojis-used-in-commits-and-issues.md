@@ -25,3 +25,5 @@ Emojis commits are based on following rules, which are inspired by [parmentf/Git
 |  Reverting changes                     | :rewind: `:rewind:`
 |-- **Files/folders/repo** --
 |  Move / rename                         | :truck: `:truck:`
+|-- **Issues comment list item** --
+|  In progress                           | :construction: `:construction:`
