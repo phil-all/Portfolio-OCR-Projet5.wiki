@@ -1,4 +1,10 @@
-# OS list
+# Content
+-   [Install](#install)
+-   [Use](#use)
+
+# Install
+
+## OS list
 
 -   [Linux Debian familly](#Composer-install-for-debian-linux-user)
 -   [Others OS](#Others-OS)
@@ -7,7 +13,7 @@
 
 Method successfully used in **Ubuntu Studio 20.04**.
 
-## 1. install php-cli
+### 1. install php-cli
 
 Needed for a `composer` install.
 Update your packages manager as usual :
@@ -22,7 +28,7 @@ Then, install `php-cli` (needed by composer), type Y and `ENTER`
 sudo apt-get install php-cli unzip
 ```
 
-## 2. download composer
+### 2. download composer
 
 Be sure you're in origin folder, and download composer installer script
 
@@ -49,7 +55,7 @@ Output will display
 installer verified
 ```
 
-## 3. install composer
+### 3. install composer
 
 ```bash
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
@@ -71,6 +77,22 @@ To checks Composer is successfully installed and globaly available in all system
 composer
 ```
 
-# Others OS
+## Others OS
 
 Please consult online `composer` documentation
+
+# Use
+
+## composer.json
+
+Be sure you've copied the composer.json file which contains project required dependencies informations.
+And then, call composer dencencies manager as follow :
+
+```bash
+composer install
+```
+
+This will install the dependencies packages into the vendor directory.
+
+
+
